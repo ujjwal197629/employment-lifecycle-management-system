@@ -1,0 +1,11 @@
+-r base.txt
+
+ipdb
+ipython
+django-debug-toolbar
+django-extensions
+black
+pre-commit
+whitenoise
+aiohttp==3.9.0b0
+# python-magic-bin # for development in windows platform

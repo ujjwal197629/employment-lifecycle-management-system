@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      /* Inline CSS is recommended for email clients */
+      .email-card {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        border: 1px solid #B4B3B3;
+        border-radius: 8px;
+        padding: 20px;
+        background-color: #FFFFFF;
+        font-family: Arial, sans-serif;
+      }
+      .email-header {
+        font-size: 20px;
+        font-weight: bold;
+        color: #000000; /* Set text color to black */
+      }
+      .email-body {
+        margin-top: 10px;
+        font-size: 16px;
+        line-height: 1.5;
+        color: #000000; /* Set text color to black */
+      }
+      .button {
+        display: inline-block;
+        padding: 10px 20px;
+        font-size: 16px;
+        color: #FFFFFF; /* Set text color in button to white */
+        background-color: #1DA62D; /* Button background color */
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 10px;
+      }
+      .wish {
+        margin-top: 25px;
+        font-size: 16px;
+        color: #000000; /* Set text color to black */
+      }
+      .img-section {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+      }
+      .img-section img {
+        max-width: 150px;
+      }
+      a {
+        color: #1DA62D; /* Link color */
+        word-break: break-word;
+      }
+      button{
+        color: #FFFFFF;
+        background-color: #1DA62D;
+        border: none;
+      }
+
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; font-family: Arial, sans-serif;">
+    <div class="email-card">
+      <div class="img-section">
+        <img src="https://nagarikrojgar.com/NrLogo.png" alt="Nagarik Rojgar Logo" />
+      </div>
+      <h2 class="email-header">Hi {{ full_name }},</h2>
+      <div class="email-body">
+        <strong>{{ sender }}</strong> has sent you an invitation to join their organisation’s Nagarik Rojgar account.
+        <p>Click the link below to join:</p>
+        <a href="{{ invite_link }}" class="button"><button>Join Now</button></a>
+        <p>If the above button doesn't work, please access the link below to accept the invitation:</p>
+        <a href="{{ invite_link }}">{{ invite_link }}</a>
+        <div class="wish">
+          <p>Best,</p>
+          <p>Team Nagarik Rojgar</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

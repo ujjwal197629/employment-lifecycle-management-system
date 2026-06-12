@@ -1,0 +1,22 @@
+Django==5.0.8
+psycopg2-binary
+django-extensions
+djangorestframework
+djangorestframework-simplejwt
+django-versatileimagefield
+django-storages
+boto3
+django-filter
+django-jazzmin
+django-cors-headers
+oauthlib
+requests
+attrs
+twilio
+django-ckeditor-5
+pyfcm
+fcm-django
+reportlab
+# django-silk
+django-solo
+cryptography
