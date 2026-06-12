@@ -1,7 +1,11 @@
 from twilio.rest import Client
+import os
+import environ
+env = environ.Env()
+environ.Env.read_env(os.path.join(os.path.dirname(__file__), '.env'))
 
-account_sid = "AC132cb4af50f40811d32ae06d4898ed55"
-auth_token = "e12ed36f5bb18d2bb5d96cf238297185"
+account_sid = env("TWILIO_ACCOUNT_SID")
+auth_token = env("TWILIO_AUTH_TOKEN")
 
 client = Client(account_sid, auth_token)
 

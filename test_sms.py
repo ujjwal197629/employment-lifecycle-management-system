@@ -1,6 +1,10 @@
 import requests
+import os
+import environ
+env = environ.Env()
+environ.Env.read_env(os.path.join(os.path.dirname(__file__), '.env'))
 
-sms_token = "677f05205cc2dd60a83bc058a956805a0fc47aad2ed7ecc23c195634dfbb376c"
+sms_token = env("SMS_TOKEN")
 
 res = requests.get(
     "https://sms.aakashsms.com/sms/v3/send/?auth_token={}&to={}&text={}".format(
